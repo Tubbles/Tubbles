@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hi there, I'm Johan Eriksson 👋
+
+- 🌱 I’m currently learning odin
+- 💬 Ask me about anything embedded
 
 <!--
 **Tubbles/Tubbles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
